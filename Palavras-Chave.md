@@ -1,4 +1,4 @@
-# Palavras-Chaves
+# Palavras-Chave
 
 Aqui estão  as principais palavras-chaves que segundo pesquisa utilizando a Keyword Planner do Google realizada em Março de 2017, possuem um volume de mais de 1000 buscas/mês na região de Pato Branco, estado do Paraná:
 
