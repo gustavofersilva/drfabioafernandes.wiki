@@ -13,4 +13,4 @@
 
 3. Arquitetura da Informação
 
-   3.1 [Estrutura]()
+   3.1 [Estrutura](https://github.com/gustavofersilva/drfabioafernandes/wiki/Estrutura)
