@@ -3,9 +3,9 @@
 1. [Home](https://github.com/gustavofersilva/drfabioafernandes/wiki)
 2. Estudo do Prospecto
 
-   2.1. [Informações Gerais](https://github.com/gustavofersilva/drfabioafernandes/wiki/Informa%C3%A7%C3%B5es-Gerais)
+   2.1 [Informações Gerais](https://github.com/gustavofersilva/drfabioafernandes/wiki/Informa%C3%A7%C3%B5es-Gerais)
 
-   2.2. [Demografia](https://github.com/gustavofersilva/drfabioafernandes/wiki/Demografia)
+   2.2 [Demografia](https://github.com/gustavofersilva/drfabioafernandes/wiki/Demografia)
 
    2.3  [Personas](https://github.com/gustavofersilva/drfabioafernandes/wiki/Personas)
    
